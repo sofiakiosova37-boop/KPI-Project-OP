@@ -1,0 +1,49 @@
+.calculate {
+  background: rgb(148, 255, 246);
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.calculate h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.calculate label {
+  display: block;
+  margin: 10px 0 5px;
+  font-weight: bold;
+}
+
+.calculate input {
+  width: 80%;
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #aaa;
+  margin-bottom: 15px;
+}
+
+.calculate button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  background-color: #1e90ff;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.calculate button:hover {
+  background-color: #007acc;
+}
+
+#result {
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: bold;
+}

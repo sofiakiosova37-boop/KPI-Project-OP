@@ -1,0 +1,86 @@
+.QuizButton{
+    color: black;
+    background: #d2d5ff;
+    background-color:none;
+    text-align: center;
+    border-radius: 25px;
+    font-size: 45px;
+    padding: 20px 40px;                                 
+}
+
+.QuizButton:hover {
+    text-decoration: underline;
+    transform: scale(1.1);
+    cursor: pointer;}
+
+    .HeadTitle {
+    font-size: 25px; 
+    text-align: center;
+}
+
+.Introduction {
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 2px;
+}
+
+.main {
+    font-size: 20px;
+    border: 2px solid white;
+    border-color: rgb(255, 255, 255);
+    width: 90%;
+    border-radius: 45px;
+    background-color: rgba(255, 255, 255, 0.1); 
+    padding: 10px 30px;
+    margin: auto;
+}
+
+.text {
+    font-size: 20px;
+}
+
+table {
+  width: 100%;              
+  text-align: left;    
+  border-spacing: 10px;   
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 3px solid #000000; 
+  padding: 8px;           
+}
+
+th {
+  background-color: #d2d5ff; 
+}
+
+.TablePhoto {
+    width: 150px;          
+    height: auto;          
+    border-radius: 10px;   
+    border: 2px solid #333;
+    display: block;        
+    margin: 0 auto;      
+}
+
+.TablePhoto:hover {
+  transform: scale(1.1);    
+  transition: 0.3s ease;    
+  cursor: pointer;
+}
+
+.border {
+    font-size: 20px;
+    color:rgb(0, 0, 0);
+    text-align: left;
+    border: 2px solid white;
+    border-color: rgb(255, 255, 255);
+    width: 90%;
+    border-radius: 30px;
+    background-color: rgba(255, 255, 255, 0.1); 
+    padding: 10px 30px;
+    margin: auto;
+}
